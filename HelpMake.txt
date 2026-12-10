@@ -1,0 +1,18 @@
+Compiler: g++
+Version: std=c++20
+Output: hhub
+Includes {
+    include
+    .
+}
+
+Flags {
+    -Wall
+    -Wextra
+    -Wpedantic
+    -Werror
+}
+
+InputFiles {
+    src/**/*.cpp
+}
